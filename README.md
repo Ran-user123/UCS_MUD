@@ -1,5 +1,7 @@
 # Evennia Dungeon Game Development Guide
 
+No idea if this works, pushed to wrong branch in vscode
+
 This document compiles all knowledge and guidance for building a dungeon game with Evennia — covering NPC AI, custom items/armour, character classes/species, turn-based combat mechanics, collaborative combat, custom bosses, loot tables, damage types, armour/class/species integration, and the folder structure with explanations of why each folder exists.
 
 ---
