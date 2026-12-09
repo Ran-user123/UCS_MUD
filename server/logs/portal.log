@@ -122,14 +122,3 @@
 |Portal| 2026-12-08 14:19:04 [..] Websocket starting on 4002
 |Portal| 2026-12-08 14:19:04 [..] Webserver-proxy starting on 4001
 |Portal| 2026-12-08 14:19:04 [..] Portal starting server ... 
-|Portal| 2026-12-08 15:18:33 [..] Loaded.
-|Portal| 2026-12-08 15:18:33 [!!] Removing stale pidfile /Users/olivermiles/Downloads/dungeon_game/server/portal.pid
-|Portal| 2026-12-08 15:18:33 [..] Loading /Library/Frameworks/Python.framework/Versions/3.15/lib/python3.15/site-packages/evennia/server/portal/portal.py...
-|Portal| 2026-12-08 15:18:33 [..] Loaded.
-|Portal| 2026-12-08 15:18:33 [..] twistd 24.11.0 (/Library/Frameworks/Python.framework/Versions/3.15/bin/python3 3.15.2) starting up.
-|Portal| 2026-12-08 15:18:33 [..] reactor class: twisted.internet.selectreactor.SelectReactor.
-|Portal| 2026-12-08 15:18:34 [..] AMP starting on 4006
-|Portal| 2026-12-08 15:18:34 [..] Telnet starting on 4000
-|Portal| 2026-12-08 15:18:34 [..] Websocket starting on 4002
-|Portal| 2026-12-08 15:18:34 [..] Webserver-proxy starting on 4001
-|Portal| 2026-12-08 15:18:34 [..] Portal starting server ... 
