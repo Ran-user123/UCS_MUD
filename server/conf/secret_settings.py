@@ -14,4 +14,4 @@ to override your public, shared settings.
 # Django's cookies and should not be publicly known. It should also
 # generally not be changed once people have registered with the game
 # since it will invalidate their existing sessions.
-SECRET_KEY = '^[9/r1$mPtI2>nqfbAciQoN]EOj7J5Xzv*&~)-;D'
+SECRET_KEY = '#E0Z6?Tw_]%8Y!-"M5$_oI2,^qK+"nCLXNDa[kit'

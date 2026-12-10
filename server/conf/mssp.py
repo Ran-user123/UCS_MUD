@@ -19,9 +19,8 @@ needed on the Evennia side.
 """
 
 MSSPTable = {
-    # The NAME field is automatically set from settings.SERVERNAME. To override,
-    # uncomment the line below.
-    # "NAME": "My Custom Name",
+    # Required fields
+    "NAME": "Mygame",  # usually the same as SERVERNAME
     # Generic
     "CRAWL DELAY": "-1",  # limit how often crawler may update the listing. -1 for no limit
     "HOSTNAME": "",  # telnet hostname

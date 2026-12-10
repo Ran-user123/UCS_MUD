@@ -16,6 +16,9 @@ own cmdsets by inheriting from them or directly from `evennia.CmdSet`.
 
 from evennia import default_cmds
 
+from .combat_commands import CmdAttack, CmdFlee, CmdStats
+from .skill_commands import CmdLearn, CmdSkills
+
 
 class CharacterCmdSet(default_cmds.CharacterCmdSet):
     """
@@ -32,8 +35,12 @@ class CharacterCmdSet(default_cmds.CharacterCmdSet):
         """
         super().at_cmdset_creation()
         #
-        # any commands you add below will overload the default ones.
-        #
+        # templated game commands:
+        self.add(CmdAttack())
+        self.add(CmdFlee())
+        self.add(CmdStats())
+        self.add(CmdLearn())
+        self.add(CmdSkills())
 
 
 class AccountCmdSet(default_cmds.AccountCmdSet):
