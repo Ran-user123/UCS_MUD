@@ -1,0 +1,75 @@
+# Weapon and Magic Categories
+
+## 1. Swords
+- Short Sword
+- Long Sword
+- Great Sword
+- Rapier
+- Zweihänder
+- Broad Sword
+- Katana
+- Curved Swords
+
+## 2. Shields
+- Round Shield
+- Buckler
+- Tower Shield
+- M Shield (unclear handwriting)
+- Great Shield
+
+## 3. Ranged Weapons
+- Bows
+- Crossbows
+- Flintlocks
+- Slingshots
+- Heavy Crossbow
+- Repeating Crossbow
+- Longbow
+
+## 4. Spears
+- Boar Spear
+- Ahlspiess
+- Halberd
+- Warhammer
+- Pike
+- Scythe
+- Spear
+- Warscythe
+- Spetum
+
+## 5. Blunt / Bludgeoning Weapons
+- Cudgel
+- Morning Star
+- Bats (Wood / Metal)
+- Fist / Gauntlet
+- Great Clubs
+
+## 6. Daggers
+- BC-4
+- Push Dagger
+- Dirk
+- Stiletto
+- Switchblade
+- Tanto
+- Kris
+- Katar
+
+## 7. Throwable Weapons
+- Rocks
+- Kunai
+- Knives
+- Bombs
+- Shuriken
+- Random Bullshit
+- Chakrams
+
+## 8. Grimoires / Magic
+
+### Magic Types
+- Water
+- Fire
+- Lightning
+- Poison
+- Conjuring
+- Enchanting
+- Explosion

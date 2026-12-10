@@ -1,0 +1,71 @@
+# Game Prologue and Progression
+
+## 1. Prologue: Starting Area
+
+### Starting Sequence
+1. Start the game.
+2. Enter the Tutorial Town.
+3. Complete the Tutorial Boss.
+4. Complete the Road Tutorial.
+5. Arrive at Beginner Town.
+6. Make a Companion Choice.
+
+## 2. Main Progression
+
+### First Area
+- Travel along the First Road.
+- Enter the First Dungeon.
+- Defeat Boss 1.
+
+### Second Area
+- Travel along the Second Road.
+- Arrive at Second Town.
+- Enter Dungeon 2.
+
+### Optional Content
+From Second Town:
+- Access the Forest Area.
+- Complete an Optional Quest.
+- Reach a Clearing.
+- Encounter a Secret Gnome Boss.
+
+### Third Area
+- Travel along the next Road.
+- Arrive at Third Town.
+- Enter Dungeon 3.
+
+### Fourth Area
+- Travel along the Fourth Road.
+- Arrive at Fourth Town.
+- Encounter the BBEG in Town.
+
+## 3. BBEG Encounters
+
+Following the Fourth Town:
+1. First BBEG Encounter.
+2. Damage to cart that the player is riding in.
+3. Small quest to fix the cart before the endgame.
+
+## 4. Endgame and Open World
+
+After the main progression, the game transitions towards an open-world experience.
+
+### Open World / Free Roam
+- Choice-based world progression.
+- Open-world exploration.
+- Free roaming.
+
+### World Creation
+- Choice-based creator.
+- Make Dungeons.
+- Make Towns.
+
+## 5. End
+
+The progression diagram concludes with an END marker.
+
+---
+
+**Notes on the original whiteboard:**
+- BBEG refers to the main antagonist or final major enemy.
+- The final section appears to introduce player choice, world creation and free roaming.
