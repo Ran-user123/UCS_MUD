@@ -1,0 +1,16 @@
+# Armour Categories
+
+## 1. Light Armour
+- Leather
+- Chainmail
+- Brigandine
+
+## 2. Medium Armour
+- Scale Mail
+- Hide Armour
+- Half Plate / Partial Plate
+
+## 3. Heavy Armour
+- Full Plate
+- Living Wood Armour
+- Paladin Style
